@@ -1,0 +1,46 @@
+[
+  {
+    "name": "auto-copy-otp",
+    "match": {
+      "kind": "otp"
+    },
+    "actions": {
+      "copy_otp": true,
+      "vibrate": 60
+    }
+  },
+  {
+    "name": "finance-buzz",
+    "match": {
+      "kind": "finance"
+    },
+    "actions": {
+      "vibrate": 90,
+      "log_expense": true
+    }
+  },
+  {
+    "name": "youtube-watch-later",
+    "match": {
+      "domain": "youtube.com"
+    },
+    "actions": {
+      "add_tags": [
+        "watch-later"
+      ]
+    }
+  },
+  {
+    "name": "urgent-notify",
+    "match": {
+      "contains": "\\b(urgent|asap|deadline)\\b"
+    },
+    "actions": {
+      "add_tags": [
+        "urgent"
+      ],
+      "notify": true,
+      "vibrate": 140
+    }
+  }
+]
